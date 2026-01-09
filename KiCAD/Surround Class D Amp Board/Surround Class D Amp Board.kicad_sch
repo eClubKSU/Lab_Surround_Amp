@@ -2,9 +2,51 @@
 	(version 20250114)
 	(generator "eeschema")
 	(generator_version "9.0")
-	(uuid 907db17f-b5ca-48e2-a7c2-90eade45f694)
+	(uuid "907db17f-b5ca-48e2-a7c2-90eade45f694")
 	(paper "A4")
 	(lib_symbols)
+	(sheet
+		(at 127 25.4)
+		(size 27.94 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "44168d37-3bde-445f-9700-3687adf3176f")
+		(property "Sheetname" "Front Stereo Pair"
+			(at 127 24.6884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Front_Sterio_Pair.kicad_sch"
+			(at 127 56.4646 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Surround Class D Amp Board"
+				(path "/907db17f-b5ca-48e2-a7c2-90eade45f694"
+					(page "2")
+				)
+			)
+		)
+	)
 	(sheet_instances
 		(path "/"
 			(page "1")
