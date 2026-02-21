@@ -623,6 +623,10 @@
     [
       "44168d37-3bde-445f-9700-3687adf3176f",
       "Front Stereo Pair"
+    ],
+    [
+      "e5ab95ad-2b08-4324-82f5-64a7aeae3c28",
+      "Codec"
     ]
   ],
   "text_variables": {}
